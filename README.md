@@ -13,7 +13,7 @@ A **medium-level, client-side web app** that helps college students assess place
 
 ## Quick Start
 
-From the project root:
+From the project root :
 
 ```bash
 npm install --prefix frontend
